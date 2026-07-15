@@ -1,0 +1,15 @@
+sources:
+  - name: stage
+    database: bank360_db  
+    schema: stage  
+    tables:
+      - name: customers
+      - name: accounts
+      - name: transactions
+      - name: loans
+      - name: branch
+      - name: employee
+      - name: cards
+
+
+
